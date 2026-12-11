@@ -175,6 +175,9 @@ YouTube demonstration link: https://www.youtube.com/watch?v=lrCvkVXT0bE
 ## 15. Author
 
 NIYIGENA Dieudonne Antoine
+IHOZO UTETE Melissa
+NIYONSABA Mource
+NIYOMUKIZA Mechack
 
 Bachelor of Technology in Mechatronics Technology
 
