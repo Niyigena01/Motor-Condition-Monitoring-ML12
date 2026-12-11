@@ -170,7 +170,7 @@ Open the local URL displayed in the terminal to access the monitoring dashboard.
 
 ## 14. Project Demonstration
 
-YouTube demonstration link: To be added.
+YouTube demonstration link: https://www.youtube.com/watch?v=lrCvkVXT0bE
 
 ## 15. Author
 
